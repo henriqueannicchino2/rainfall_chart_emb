@@ -1,0 +1,26 @@
+.buttons{
+    float: "left";
+    margin-left: "5%";
+}
+
+.container{
+	width: 60%;
+	/*height: 405px;*/
+	margin: 40px auto;
+	/*overflow-y: auto;*/
+}
+
+.table{
+	border-collapse: collapse;
+	width: 100%;
+	background-color: rgba(75, 192, 192, 0.6);
+}
+
+.table, th, td{
+	border: 1px solid lightgray;
+	padding: 3px;
+}
+
+.table th{
+	height: 5px;
+}
